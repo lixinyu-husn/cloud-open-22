@@ -1,0 +1,21 @@
+{
+  "key_id": "K40",
+  "generation": 1,
+  "salt": "3633141687a99df803c669500609507e",
+  "owner_name": "豆奶",
+  "owner_uid": "c40b6aa2-de1e-49ba-8d50-144411fe78e6",
+  "base_fp": "3d6bbaab9402",
+  "server_repo": "lixinyu-husn/cloud-open-22",
+  "envelope": "keys/K40-gen1.enc",
+  "cron": "39 */2 * * *",
+  "concurrency_group": "eternal-K40",
+  "triad_group": "T14",
+  "triad_role": "A",
+  "peers": [
+    "K41",
+    "K42",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
