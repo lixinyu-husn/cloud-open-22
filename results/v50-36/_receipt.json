@@ -1,9 +1,9 @@
 {
   "id": "v50-36",
   "status": "ok",
-  "started_at": "2026-12-30T01:53:19+00:00",
-  "finished_at": "2026-12-30T01:53:21+00:00",
-  "duration_sec": 1.67,
+  "started_at": "2026-12-30T01:59:12+00:00",
+  "finished_at": "2026-12-30T01:59:13+00:00",
+  "duration_sec": 1.07,
   "runner": "github-actions",
   "runner_os": "posix",
   "payload": {
